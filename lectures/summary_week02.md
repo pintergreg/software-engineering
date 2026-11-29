@@ -47,9 +47,9 @@ link-citations: true
 :::::::::
 ::::::::: {.column width="50%"}
 :::::: {.r-stack}
-![](figures/waterfall.svg){width=500}
+![](figures/waterfall.drawio.svg){width=500}
 
-![](figures/waterfall_modified.svg){width=500 .fragment}
+![](figures/waterfall_modified.drawio.svg){width=500 .fragment}
 ::::::
 :::::::::
 ::::::::::::

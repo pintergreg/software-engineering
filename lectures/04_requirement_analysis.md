@@ -626,7 +626,7 @@ you can read [the rest of the scenarios](https://dannorth.net/blog/whats-in-a-st
 
 ## flowchart example
 
-![a code review process](figures/proc3.png){height=500}
+![a code review process](figures/review_process.drawio.svg){height=525}
 
 
 # data flow diagram (DFD) {visibility=hidden}

@@ -26,7 +26,7 @@ link-citations: true
 
 # waterfall model
 
-![](figures/waterfall.svg){width=750}
+![](figures/waterfall.drawio.svg){width=750}
 
 ::: notes
 - earliest SDLC model
@@ -42,7 +42,7 @@ link-citations: true
 
 ## modified waterfall model
 
-![based on Figure 4 of [@royce1970managing]](figures/waterfall_modified.svg){width=750}
+![based on Figure 4 of [@royce1970managing]](figures/waterfall_modified.drawio.svg){width=750}
 
 ::: {.text-align-left}
 why is this important?

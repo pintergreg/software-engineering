@@ -544,7 +544,7 @@ based on: [Code Review Guidelines for Humans](https://phauer.com/2018/code-revie
 
 :::::::::::: {.columns .column-gapless}
 ::::::::: {.column width="60%"}
-![](figures/proc3.png){width=500}
+![](figures/review_process.drawio.svg){height=500}
 
 :::::::::
 ::::::::: {.column width="40%" .mt-5 .text-smaller}
