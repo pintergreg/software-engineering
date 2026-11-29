@@ -1,6 +1,0 @@
-@startuml
-skin rose
-scale 4
-:user: --> (login)
-:user: --> (play)
-@enduml
