@@ -529,3 +529,10 @@
 2. [ ] Product Owner  
 3. [ ] Development Team  
 4. [ ] Project Manager  
+
+### Which statement best captures Knuth’s advice on optimization?
+
+1. [ ] Optimize every function before release.
+2. [ ] Avoid optimization even when a measured bottleneck exists.
+3. [ ] Optimize the parts with the most lines of code.
+4. [x] Avoid premature optimization; measure and focus on bottlenecks.
