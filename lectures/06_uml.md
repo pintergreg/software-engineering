@@ -574,7 +574,7 @@ more at [Deployment Diagram in Unified Modeling Language(UML)](https://www.geeks
 ![](figures/uml/stopwatch_state_commented.svg){width=350}
 :::::::::
 ::::::::: {.column width="40%" .mt-4}
-![](figures/borrowed/cronometro-mauro-olivo-01.svg){width=175}
+![](figures/publicdomainvectors/cronometro-mauro-olivo-01.svg){width=175}
 :::::::::
 ::::::::::::
 
