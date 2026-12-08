@@ -77,7 +77,7 @@ link-citations: true
 
 :::::::::
 ::::::::: {.column width="25%"}
-![](figures/borrowed/mermaid-diagram-2026-07-31-130228.svg)
+![](figures/mermaid-diagram-2026-07-31-130228.svg)
 
 :::::::::
 ::::::::::::

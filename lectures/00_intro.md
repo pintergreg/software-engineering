@@ -320,7 +320,7 @@ expectation: AI's going to make it so much faster
 
 :::::::::
 ::::::::: {.column width="25%"}
-![](figures/borrowed/mermaid-diagram-2026-07-31-130228.svg)
+![](figures/mermaid-diagram-2026-07-31-130228.svg)
 
 :::::::::
 ::::::::::::
