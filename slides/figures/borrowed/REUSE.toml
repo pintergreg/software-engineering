@@ -1,0 +1,222 @@
+version = 1
+
+[[annotations]]
+path = ["c4/*"]
+precedence = "override"
+SPDX-FileCopyrightText = "Simon Brown"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["Apple-lisa-1.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Timothy Colegrove"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["muni_metro.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Albert"
+SPDX-License-Identifier = "CC-BY-NC-2.0"
+
+[[annotations]]
+path = ["2012-11-19-0430-software-engineering-now-with-cats_CC_BY-NC-ND.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Oliver Knörzer"
+SPDX-License-Identifier = "CC-BY-NC-ND-3.0"
+
+[[annotations]]
+path = ["080527-F-0000A-001.JPG"]
+precedence = "override"
+SPDX-FileCopyrightText = "Karen Abeyasekere, U.S. Air Force"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["CrispPlanningPokerDeck.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Hkniberg"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["CouplingVsCohesion.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Евгений Мирошниченко"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["GanttChartAnatomy.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Garry L. Booker"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["Mars_Climate_Orbiter_2.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "NASA/JPL/Corby Waste"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["sample_floorplan.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Boereck"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["762px-Smell_of_Tammany.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Thomas Nast"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["Devops-toolchain.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Kharnagy"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["KDE_Plasma_5.22.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "KDE"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["cfd.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Paul Klipp"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["Risk Log - Party Example.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Hou710"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["RJ-45_Ethernet_socket_on_Lenovo_T410_Laptop.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Pittigrilli"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["ProgrammerInterrupted.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "2013 Jeeson Heeris"
+SPDX-License-Identifier = "CC-BY-NC-ND-2.5"
+
+[[annotations]]
+path = ["sprint_review.png", "zombie_scrum*.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Threa Schukken"
+SPDX-License-Identifier = "CC-BY-NC-ND-4.0"
+
+[[annotations]]
+path = ["Linux kernel and OpenGL video games.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = "ScotXW"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = ["risk-storming-*.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "Simon Brown"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["simple_kanban_board.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Jeff Lasovski"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = ["vc-xkcd.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Simon Mutch"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = ["test_dummy.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Leo Reynolds"
+SPDX-License-Identifier = "CC-BY-NC-SA-2.0"
+
+[[annotations]]
+path = ["wikipedia/Cynefin_framework_2022.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Thomas B. Cox"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["wikipedia/drone_show_at_sydney_2023.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Leoxiong"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["class_relations.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Yanpas"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["geek_and_poke/*"]
+precedence = "override"
+SPDX-FileCopyrightText = "Oliver Widder (Geek and Poke)"
+SPDX-License-Identifier = "CC-BY-3.0"
+
+[[annotations]]
+path = ["Jenkins_logo.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = "The Jenkins project (http://jenkins-ci.org/)"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = ["GitLab_icon.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = "GitLab"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["Font_Awesome_5_brands_github.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Font Awesome"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["td-design-thinking-non-linear-process.webp"]
+precedence = "override"
+SPDX-FileCopyrightText = "Interaction Design Foundation"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["split_restaurant_bill.jpg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Eben Halford"
+SPDX-License-Identifier = "CC-BY-SA-2.5"
+
+[[annotations]]
+path = ["ruff_speed.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = [
+    "Copyright (c) 2022 Charles Marsh",
+    "Copyright (c) 2025-2026 Astral Software Inc.",
+    "Copyright (c) 2026 OpenAI"
+]
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["a-very-comprehensive-and-precise-spec.jpg"]
+SPDX-FileCopyrightText = "CommitStrip"
+SPDX-License-Identifier = "LicenseRef-CommitStrip"
+
+[[annotations]]
+path = ["how_to_run_short_and_effective_meetings.jpg"]
+SPDX-FileCopyrightText = "Sam Lau"
+SPDX-License-Identifier = "LicenseRef-Personal-Permission"
+
+[[annotations]]
+path = ["quick_call.jpg"]
+SPDX-FileCopyrightText = "Ash Lamb"
+SPDX-License-Identifier = "LicenseRef-Personal-Permission"
+
+[[annotations]]
+path = ["lego_car_by_brick_experiment_channel.jpg"]
+SPDX-FileCopyrightText = "Brick Experiment Channel"
