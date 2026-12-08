@@ -1,0 +1,179 @@
+version = 1
+
+[[annotations]]
+path = [
+    "README.md",
+    "lectures/*.md",
+    "practicals/*.md",
+    "practicals/*.puml",
+    "practicals/usm_excalidraw_template.excalidraw*",
+    "lectures/references.bib",
+    "lectures/wikipedia.bib",
+    "lectures/figures/gitea_*.png",
+    "lectures/figures/github_*.png",
+    "lectures/figures/dependabot*.png",
+    "lectures/figures/referenced_issue.png",
+    "lectures/figures/**/*.puml",
+    "lectures/figures/**/*.mermaid",
+    "lectures/figures/**/*.drawio.svg",
+    "lectures/figures/burndownchart*.svg",
+    "lectures/figures/fagan_inspection.svg",
+    "lectures/figures/gantt_semester*",
+    "lectures/figures/user_statistics/*",
+    "lectures/figures/uml/*",
+    "lectures/figures/social_media_platform/*",
+    "lectures/figures/cdf*.svg",
+    "lectures/figures/pie/*",
+    "lectures/figures/gof/*",
+    "lectures/figures/uml/*",
+    "lectures/figures/usm/*",
+    "lectures/figures/solid/*",
+    "lectures/figures/smarthome/*",
+    "lectures/figures/how_developers_spend_time.*",
+    "lectures/figures/postels_law.*",
+    "lectures/figures/progress_foo.*",
+    "lectures/figures/sitemap_wbs.svg",
+    "lectures/figures/mental_map_*.svg",
+    "lectures/figures/unary_union.svg",
+    "lectures/figures/deprecated_unary_union.png",
+    "lectures/figures/c4_drawings_person_shape.png",
+    "lectures/figures/hugo_0_147_3.png",
+    "lectures/figures/autocrop.png",
+    "lectures/figures/lo_calc_save_csv.png",
+    "lectures/figures/india*.png",
+    "lectures/figures/gcc_codebase_growth.*",
+    "lectures/figures/firefox_codebase_growth.*",
+    "lectures/figures/communication_overhead*.svg",
+    "lectures/figures/choreographer/geojson_io.png",
+    "lectures/figures/project_timeline_*.svg",
+    "lectures/figures/quality_user_story_framework.svg",
+    "lectures/figures/complex_projects.drawio.*.svg",
+    "lectures/figures/code_coverage_*.svg",
+    "lectures/figures/go report_ *.svg",
+    "lectures/figures/branching.svg",
+    "lectures/figures/mermaid-diagram-2026-07-31-130228.svg",
+    "lectures/figures/intuitive_version_tracking.svg",
+    "lectures/mindmap/*.md",
+    "plot/data/**/*.txt",
+    "plot/data/**/*.csv",
+    "assets/qr_code.png"
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2025 Gergő Pintér"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["lectures/figures/choreographer/drone_show_gpt_image2*.png"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "GPT Image2"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["resources/2020-Scrum-Guide-US.pdf"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "© 2020 Ken Schwaber and Jeff Sutherland"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["resources/Kanban-Guide-2020-12.pdf"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "© 2019-2020 Orderly Disruption Limited, Daniel S. Vacanti, Inc."
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = ["resources/quickstart-guide-to-user-story-mapping.pdf"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2019 Eben Halford"
+SPDX-License-Identifier = "CC-BY-SA-2.5"
+
+[[annotations]]
+path = ["lectures/figures/borrowed/xkcd/*"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "Randall Munroe"
+SPDX-License-Identifier = "CC-BY-NC-2.5"
+
+[[annotations]]
+path = ["assets/by-sa.svg"]
+precedence = "override"
+SPDX-FileCopyrightText = "Creative Commons"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = [
+    "build.rb",
+    "**/build_slides.rb",
+    "lectures/*.rb",
+    "practicals/groups/shuffle.rb",
+    "assets/highlight_line.js",
+    "assets/exclude_elements.lua",
+    "assets/helpers.css",
+    "assets/custom.css",
+    "assets/custom-mdbook.css",
+    "assets/custom_after_body.html",
+    "assets/custom_header.html",
+    "code/**/*",
+    "plot/*.py",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2025 Gergő Pintér"
+SPDX-License-Identifier = "BSD-2-Clause"
+
+[[annotations]]
+path = ["lectures/figures/publicdomainvectors/*.svg"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "publicdomainvectors.org"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["assets/reveal.js-*/**/*"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright (C) 2011-2024 Hakim El Hattab, http://hakim.se, and reveal.js contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["assets/verticator-*/**/*"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright (c) 2024 Martijn De Jongh (Martino)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["assets/quizdown-*/**/*"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright (c) 2020-2021 Malte Bonart https://maltebonart.de"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["assets/reveal_menu-*/*"]
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright (C) 2020 Greg Denehy"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["assets/reveal_menu-*/font-awesome/webfonts/*"]
+precedence = "override"
+SPDX-FileCopyrightText = "Fonticons, Inc. (https://fontawesome.com)"
+SPDX-License-Identifier = "OFL-1.1"
+
+[[annotations]]
+path = ["assets/fontawesome-*/**"]
+precedence = "override"
+SPDX-FileCopyrightText = "Fonticons, Inc. (https://fontawesome.com)"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = ["assets/*.csl"]
+precedence = "override"
+SPDX-FileCopyrightText = "CSL project (https://citationstyles.org)"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = ["**/.gitignore", ".gitattributes", "book.toml", "CITATION.cff", ".github/workflows/main.yaml", "**/.python-version", "**/pyproject.toml", "**/uv.lock", "workflow.sh", "**/plotting_config.yaml", "**/build_config.yaml"]
+precedence = "override"
+SPDX-FileCopyrightText = "2025 Gergő Pintér"
+SPDX-License-Identifier = "0BSD"
+
+[[annotations]]
+path = ["lectures/quiz/questions.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "2025 Gergő Pintér"
+SPDX-License-Identifier = "CC0-1.0"
