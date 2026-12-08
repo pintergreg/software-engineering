@@ -18,3 +18,7 @@
 ## 
 
 - [Using the 5S principle in coding](https://santhoshsundar.medium.com/using-the-5s-principle-in-coding-6237a1614a02)
+
+## abstractions
+
+- [That's Not an Abstraction, That's Just a Layer of Indirection](https://fhur.me/posts/2024/thats-not-an-abstraction)
