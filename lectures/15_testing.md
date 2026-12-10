@@ -66,6 +66,15 @@ the turtle and rabbit figures by [Delapouite](https://delapouite.com/) under [CC
 :::
 
 
+# types of testing
+
+![](figures/types_of_testing.drawio.svg)
+
+::: {.text-smaller .mt-2}
+source and reading: [A Better Vocabulary for Testing](https://alperenkeles.com/posts/vocab-for-testing/) by Alperen Keles
+:::
+
+
 # what is a unit test?
 
 :::::::::::: {.columns}
