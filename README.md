@@ -34,6 +34,6 @@ During the second half of the semester, lectures also cover topics such as code 
 
 ### included into this repo
 
-- [reveal.js 5.2.1](https://github.com/hakimel/reveal.js)
+- [reveal.js 6.0.2](https://github.com/hakimel/reveal.js)
 - ieee.csl and apa.csl files are from https://github.com/citation-style-language/styles repository and licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
 - [quizdown 0.6.0](https://github.com/bonartm/quizdown-js)
